@@ -28,7 +28,13 @@ This list is generated from the dataset behind **[cloudmac.dev](https://cloudmac
 | Provider | Type | Chips | Locations | Notes |
 | --- | --- | --- | --- | --- |
 | [RentAMac](https://rentamac.io/) | Dedicated Mac | M4 | Cyprus | Dedicated M4 in Cyprus for $119, currently fully allocated |
-| [SoloRack](https://solorack.com/) | Dedicated Mac | M6 | Cyprus | Dedicated Mac mini M6 from $19/day or $112/month |
+| [SoloRack](https://solorack.com/) | Dedicated Mac | M6, M5 Ultra | Cyprus | Dedicated Mac mini M6 from $19/day or $112/month |
+
+### Czechia
+
+| Provider | Type | Chips | Locations | Notes |
+| --- | --- | --- | --- | --- |
+| [MacRental](https://macrental.eu/) | Dedicated Mac | M6, M5 Pro, M5 Max, M5 Ultra | Czechia | Dedicated Mac mini and Mac Studio in Prague, from €129/month or €10/day |
 
 ### France
 
@@ -44,9 +50,10 @@ This list is generated from the dataset behind **[cloudmac.dev](https://cloudmac
 | --- | --- | --- | --- | --- |
 | [Honds IT](https://honds.de/serverhousing/) | Dedicated Mac | M4 | Germany | Dedicated M4 in Aachen for €70, VAT included |
 | [MacinCloud](https://www.macincloud.com/) | Shared Mac, Dedicated Mac | 未公开的真实 Mac 硬件, M4, M2, M1 | United States, Australia, United Kingdom, Germany, Singapore, India | Managed Mac accounts from $25 across eight global regions |
-| [Sayob](https://sayob.com/) | Dedicated Mac | M4 | Germany | Dedicated M4 in Germany for €119 with gigabit networking and root access |
+| [Sayob](https://sayob.com/) | Dedicated Mac | M4, M4 Pro, M6, M5 Pro | Germany | Dedicated M4 / M6 in Frankfurt from €119, plus M5 Pro and Mac Studio |
 | [SIM-Networks](https://www.sim-networks.com/en/server/mac-os) | Dedicated Mac | M2 | Germany | Dedicated Macs in Germany, with M2 from €99.75/month |
 | [snafu](https://www.snafu.de/produkte-und-angebote/mac-server-hosting/) | Dedicated Mac | M2 | Germany | Dedicated M2 in Berlin with 16GB RAM and 512GB storage for €99 |
+| [vBoxx Mac Hosting](https://mac-hosting.vboxx.eu/) | Dedicated Mac | M6, M5 Pro | Netherlands, Germany | Dedicated M6 and M5 Pro in NL and DE, from €155 monthly |
 | [xaweho](https://xaweho.de/) | Dedicated Mac | M1, M4 | Germany | German M4 at €79 including VAT, among Europe's lowest prices |
 
 ### Hong Kong SAR China
@@ -87,7 +94,7 @@ This list is generated from the dataset behind **[cloudmac.dev](https://cloudmac
 | [Green Mini](https://www.greenmini.nl/) | Dedicated Mac, Colocation | M2, M4, M4 Pro, M3 Ultra | Netherlands | Dedicated M4 in the Netherlands from €74, plus Mac colocation |
 | [JUUZ Cloud](https://juuz.com/cloud/) | Dedicated Mac | M2 | Netherlands | Dedicated Macs in Amsterdam, with an 8GB M2 at €79/month |
 | [Macswarm](https://macswarm.com/) | Coding agent environment | Apple silicon | Netherlands, United States | macOS VMs for coding agents, billed per Pod-hour; Pro at $99/month |
-| [vBoxx Mac Hosting](https://mac-hosting.vboxx.eu/) | Dedicated Mac | M4 | Netherlands | Dedicated M4 in the Netherlands from €110 with public IP and remote power |
+| [vBoxx Mac Hosting](https://mac-hosting.vboxx.eu/) | Dedicated Mac | M6, M5 Pro | Netherlands, Germany | Dedicated M6 and M5 Pro in NL and DE, from €155 monthly |
 
 ### Singapore
 
