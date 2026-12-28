@@ -27,7 +27,7 @@ This list is generated from the dataset behind **[cloudmac.dev](https://cloudmac
 
 | Provider | Type | Chips | Locations | Notes |
 | --- | --- | --- | --- | --- |
-| [Roomier](https://roomier.dev/mac) | macOS VM | M6 | Canada | Private macOS VM in Calgary, one customer per Mac mini, US$15 per day, SSH and browser desktop |
+| [Roomier](https://roomier.dev/mac) | Dedicated Mac | M6 | Canada | Whole Mac mini M6 in Calgary with 16 GB, one customer per Mac, US$15 per day, SSH and browser desktop |
 
 ### Cyprus
 
