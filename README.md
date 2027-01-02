@@ -18,6 +18,7 @@ This list is generated from the dataset behind **[cloudmac.dev](https://cloudmac
 
 | Provider | Type | Chips | Locations | Notes |
 | --- | --- | --- | --- | --- |
+| [JustMac.APP](https://justmac.app/) | Dedicated Mac | M1, M2, M4 | Australia | Dedicated Macs in Melbourne from $10/day with SSH and browser remote desktop |
 | [MacinCloud](https://www.macincloud.com/) | Shared Mac, Dedicated Mac | 未公开的真实 Mac 硬件, M4, M2, M1 | United States, Australia, United Kingdom, Germany, Singapore, India | Managed Mac accounts from $25 across eight global regions |
 | [macmini.tech](https://www.macmini.tech/) | Dedicated Mac | M4 | Singapore, Australia | M4 in Singapore or Australia from ¥360/month on an annual plan |
 | [NewBeeMac](https://newbeemac.com/) | Dedicated Mac | M6 | Australia | Dedicated Mac mini M6 in Melbourne, Australia, from ¥999/month |
