@@ -24,6 +24,12 @@ This list is generated from the dataset behind **[cloudmac.dev](https://cloudmac
 | [NewBeeMac](https://newbeemac.com/) | Dedicated Mac | M6 | Australia | Dedicated Mac mini M6 in Melbourne, Australia, from ¥999/month |
 | [RentCC](https://rentcc.app/) | Dedicated Mac, Colocation | M4, 自带设备, M6 | South Korea, Australia | Dedicated Mac minis in South Korea with residential IP; colocation available |
 
+### Canada
+
+| Provider | Type | Chips | Locations | Notes |
+| --- | --- | --- | --- | --- |
+| [Roomier](https://roomier.dev/mac) | Dedicated Mac | M6 | Canada | Whole Mac mini M6 in Calgary with 16 GB, one customer per Mac, US$15 per day, SSH and browser desktop |
+
 ### Cyprus
 
 | Provider | Type | Chips | Locations | Notes |
